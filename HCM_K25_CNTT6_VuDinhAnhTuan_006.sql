@@ -97,16 +97,6 @@ LIMIT 3;
 SELECT tilte,stock
 FROM Books 
 LIMIT 2 OFFSET 2;
--- Cau 11
-SELECT 
-	br.borrow.id,
-    br.full_name,
-    br.tilte,
-    br.borrow_date
-FROM Borrows br
-JOIN Users u ON br.user_id = u.user_id
-JOIN Books b ON br.book_id = b.book_id
-WHERE br.status = 'Borrowing';
 -- Cau 12
 SELECT c.category_name,b.tilte
 FROM Categories c
